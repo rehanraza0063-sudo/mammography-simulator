@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mammography Biomedical Engineer Simulator</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="world" width="1280" height="640"></canvas>
+    <div id="hud" class="hidden">
+      <div id="hudTop">
+        <div id="hudRoom"></div>
+        <div id="hudRank"><span id="hudRankName"></span><div class="xpbar"><i id="hudXp"></i></div><span id="hudXpText"></span></div>
+        <div id="hudBtns">
+          <button class="hbtn" data-act="map" title="Fast travel (M)">🗺 Map</button>
+          <button class="hbtn" data-act="missions" title="Mission Board">🎯 Missions</button>
+          <button class="hbtn" data-act="dashboard" title="Equipment Dashboard">📊 Dashboard</button>
+          <button class="hbtn" data-act="toolkit" title="Toolkit (T)">🧰 Toolkit</button>
+          <button class="hbtn" data-act="audio" title="Audio settings">🔊</button>
+          <button class="hbtn" data-act="pause" title="Pause (P / Esc)">⏸</button>
+        </div>
+      </div>
+      <div id="objectives"></div>
+      <div id="hint"></div>
+    </div>
+  </div>
+  <div id="overlay" class="hidden"></div>
+  <div id="dlg" class="hidden">
+    <canvas id="dlgPortrait" width="120" height="120"></canvas>
+    <div id="dlgBody">
+      <div class="dlgHead"><b id="dlgName"></b><span id="dlgRole"></span></div>
+      <div id="dlgText"></div>
+      <div class="dlgBtns">
+        <button id="dlgReplay" class="btn small">🔁 Replay voice</button>
+        <button id="dlgSkip" class="btn small ghost">Skip ⏭</button>
+        <button id="dlgNext" class="btn small primary">Next ▶</button>
+        <button id="dlgClose" class="btn small ghost hidden">Close ✕</button>
+      </div>
+    </div>
+  </div>
+  <div id="toasts"></div>
+</div>
+<script src="data/components.js"></script>
+<script src="data/dialogues.js"></script>
+<script src="data/levels.js"></script>
+<script src="data/experiments.js"></script>
+<script src="data/missions.js"></script>
+<script src="data/quiz.js"></script>
+<script src="js/voices.js"></script>
+<script src="js/save.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/characters.js"></script>
+<script src="js/dialogue.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/mammography.js"></script>
+<script src="js/experiments.js"></script>
+<script src="js/maintenance.js"></script>
+<script src="js/troubleshooting.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/player.js"></script>
+<script src="js/game.js"></script>
+<script src="js/world.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
